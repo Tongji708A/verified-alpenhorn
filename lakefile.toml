@@ -1,0 +1,16 @@
+name = "verified_alpenhorn"
+version = "0.1.0"
+license = "MIT"
+defaultTargets = ["VerifiedAlpenhorn"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.31.0"
+
+[[lean_lib]]
+name = "VerifiedAlpenhorn"
